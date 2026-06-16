@@ -1,0 +1,4 @@
+id,lat,lng,title,description,category,iconColor,iconSize,link,image,visible,updatedAt
+1,35.681236,139.767125,東京駅周辺の投稿,サンプル投稿です,交通,#e53935,20,https://example.com,,TRUE,2026-06-16
+2,35.658581,139.745433,東京タワー周辺の投稿,写真や説明を入れられます,観光,#1e88e5,18,https://example.com,,TRUE,2026-06-16
+3,35.710063,139.8107,スカイツリー周辺の投稿,カテゴリや色で見分けられます,観光,#43a047,18,https://example.com,,TRUE,2026-06-16

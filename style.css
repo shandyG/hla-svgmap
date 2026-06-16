@@ -1,0 +1,120 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#mapcanvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #f7f7f7;
+}
+
+#gui {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+}
+
+.panel {
+  pointer-events: auto;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.16);
+}
+
+.title-panel {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  padding: 10px 12px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.note {
+  margin-top: 2px;
+  font-size: 11px;
+  color: #555;
+}
+
+.toolbar {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, 40px);
+  gap: 6px;
+  padding: 8px;
+}
+
+.toolbar button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  border-radius: 8px;
+  background: #fff;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.toolbar button:hover {
+  background: #f1f1f1;
+}
+
+#centerSight {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  font-weight: 300;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.coord-panel {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  padding: 8px 10px;
+  font-size: 12px;
+}
+
+#layerList {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  max-width: min(420px, calc(100vw - 24px));
+  max-height: 46vh;
+  overflow: auto;
+  padding: 8px;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .title-panel {
+    right: 12px;
+  }
+
+  .toolbar {
+    top: auto;
+    bottom: 72px;
+    right: 12px;
+  }
+
+  #layerList {
+    left: 12px;
+    right: 12px;
+    bottom: 112px;
+    max-height: 34vh;
+  }
+}

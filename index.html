@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1.0,maximum-scale=1.0">
+  <title>SVGMap 市民投稿マップ</title>
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- SVGMap の GIS 系レイヤーで使われることがあるため読み込んでおく -->
+  <script src="https://unpkg.com/jsts@1.6.1/dist/jsts.min.js"></script>
+</head>
+<body>
+  <div id="mapcanvas"></div>
+
+  <div id="gui">
+    <div class="panel title-panel">
+      <div class="title" id="appTitle">SVGMap 市民投稿マップ</div>
+      <div class="note">GitHub Pages + Google Spreadsheet / Apps Script</div>
+    </div>
+
+    <div class="panel toolbar" aria-label="map controls">
+      <button type="button" id="zoomIn" title="拡大">＋</button>
+      <button type="button" id="zoomOut" title="縮小">−</button>
+      <button type="button" id="gps" title="現在地">◎</button>
+      <button type="button" id="reloadMap" title="再読込">↻</button>
+    </div>
+
+    <div id="centerSight" aria-hidden="true">＋</div>
+
+    <div class="panel coord-panel">
+      <span>中心:</span>
+      <span id="centerPos">-</span>
+    </div>
+
+    <!-- SVGMap.js がここにレイヤー一覧を生成します -->
+    <div id="layerList" class="panel"></div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

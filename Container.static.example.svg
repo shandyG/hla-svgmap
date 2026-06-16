@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="-18000 -9000 36000 18000">
+  <globalCoordinateSystem
+    srsName="http://purl.org/crs/84"
+    transform="matrix(100,0,0,-100,0,0)" />
+
+  <animation
+    title="OpenStreetMap(Global)"
+    x="-18000" y="-9000" width="36000" height="18000"
+    xlink:href="https://svgmap.github.io/svgmapAppLayers/basemaps/dynamicOSM_r11.svg"
+    class="basemap switch"
+    visibility="visible" />
+
+  <!-- 静的 Container.svg として使いたい場合は、下の xxxxx を Apps Script の /exec URL に置き換えてください。 -->
+  <animation
+    title="市民投稿"
+    x="-18000" y="-9000" width="36000" height="18000"
+    xlink:href="https://script.google.com/macros/s/xxxxxxxxxxxxxxxx/exec?format=svg"
+    visibility="visible" />
+</svg>
